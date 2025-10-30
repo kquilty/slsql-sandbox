@@ -1,0 +1,9 @@
+// Setup:
+//      Install "Oracle Database 23ai Free for Windows"
+
+// Run:
+//      sqlplus "/ as sysdba"
+//      @hello.sql
+
+// (optional or put in script)
+SET SERVEROUTPUT ON SIZE UNLIMITED;
